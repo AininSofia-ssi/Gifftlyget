@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010559422104",
+    "project_id": "gifftlyget",
+    "storage_bucket": "gifftlyget.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010559422104:android:faeb7a4abb9ba689bd0aed",
+        "android_client_info": {
+          "package_name": "com.example.gifftlyget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvgokmqfrLhTI7c4OVeSYXasJaBWycuiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

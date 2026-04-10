@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/verylightgreen">
+
+    <ImageView
+        android:id="@+id/sheetItemImage"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/baseline_add_photo_alternate_24" />
+
+    <TextView
+        android:id="@+id/sheetItemTitle"
+        android:text="Title"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingTop="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/sheetItemDescription"
+        android:text="Description"
+        android:textSize="14sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/sheetItemType"
+        android:text="Type"
+        android:textSize="14sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/sheetItemLocation"
+        android:text="Location"
+        android:textSize="14sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/sheetItemAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="14sp"
+        android:textStyle="italic"
+        android:layout_marginTop="8dp" />
+
+
+    <Button
+        android:id="@+id/sheetRequestButton"
+        android:text="Request Item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/darkgreen"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/directionsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get Directions"
+        android:backgroundTint="@color/darkgreen"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"/>
+
+
+    <Button
+        android:id="@+id/sheetReportButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🚩 Report Item"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@android:color/holo_red_dark"
+        android:layout_marginTop="8dp" />
+
+
+</LinearLayout>

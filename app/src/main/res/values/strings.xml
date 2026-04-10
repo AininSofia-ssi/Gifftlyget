@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Gifftlyget</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string-array name="item_types">
+        <item>Furniture</item>
+        <item>Electronics</item>
+        <item>Books</item>
+        <item>Clothing</item>
+        <item>Others</item>
+    </string-array>
+
+</resources>
